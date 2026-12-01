@@ -4,6 +4,12 @@ All notable changes to `phil/email-preview` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-01
+
+### Changed
+
+- Requires `phil/email-templates-bundle` 0.2, the minor version published on 2026-12-01, and no earlier one.
+
 ## 0.1.0-alpha - 2026-11-27
 
 ### Added
