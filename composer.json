@@ -27,8 +27,8 @@
         "ext-intl": "*",
         "ext-libxml": "*",
         "ext-mbstring": "*",
-        "phil/email-templates-bundle": "^0.2.1@dev",
-        "symfony/mime": "^8.2"
+        "phil/email-templates-bundle": "^0.2.3@dev",
+        "symfony/mime": "^8.2.2"
     },
     "require-dev": {
         "egulias/email-validator": "^4.0",

@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=733ed971c72698f7c5c3dc72cb90fbe9895edae97d45a1f2fa6ddd6254c67e8e -->
+<!-- phil-dev source-sha256=4e41af1933a58655a78f43ec8b71323421443f52bbb24cc2b2413466aed0e004 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,17 @@ Tous les changements notables de `phil/email-preview` sont consignés dans ce fi
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.3-alpha - 2026-12-16
+
+### Sécurité
+
+- Exige `symfony/mime` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions
+  antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/mime` `CVE-2026-149604` (élevé),
+  `CVE-2026-149605` (élevé), `CVE-2026-149606` (élevé), `CVE-2026-149607` et `CVE-2026-149608`.
+- Exige `phil/email-templates-bundle` 0.2.3-alpha, sa dernière version de sécurité ; les versions antérieures ne sont
+  plus acceptées.
+
+## 0.1.2-alpha - 2026-12-08
 
 ### Sécurité
 
