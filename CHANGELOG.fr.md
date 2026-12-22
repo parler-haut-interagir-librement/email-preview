@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=4e41af1933a58655a78f43ec8b71323421443f52bbb24cc2b2413466aed0e004 -->
+<!-- phil-dev source-sha256=edcb8d85c2f8085961f92fa874719f5a24d141560954bbd117bc2188fd4751e4 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/email-preview` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-22
+
+### Sécurité
+
+- Exige `phil/email-templates-bundle` 0.3.0-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont
+  plus acceptées.
 
 ## 0.1.3-alpha - 2026-12-16
 
