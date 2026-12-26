@@ -6,6 +6,17 @@ All notable changes to `phil/email-preview` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.5-alpha - 2026-12-26
+
+### Changed
+
+- The development requirements name `phil/bench`, which runs the benchmarks.
+
+### Security
+
+- Requires `phil/email-templates-bundle` 0.4.0-alpha, its latest security release; earlier versions are no longer
+  accepted.
+
 ## 0.1.4-alpha - 2026-12-22
 
 ### Security
