@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=6ce0daf3b9d053ca422af09b92805df6903db7835f0370914ec7f59ce95ce9d3 -->
+<!-- phil-dev source-sha256=bed567769145732e7915c865adb57cea556133584f088e188c9272a50dfceba1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/email-preview` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.6-alpha - 2026-12-29
+
+### Modifié
+
+- Les dépendances de développement demandent `egulias/email-validator` 4.0.7 : jusqu'à la version 4.0.5, vérifier un long
+  nom de domaine Unicode pouvait prendre beaucoup de temps de processeur (GHSA-8fc8-4g95-gg3h).
+
+### Sécurité
+
+- Exige `phil/email-templates-bundle` 0.4.1-alpha, sa dernière version de sécurité ; les versions plus anciennes ne sont
+  plus acceptées.
 
 ## 0.1.5-alpha - 2026-12-26
 
