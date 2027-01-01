@@ -6,6 +6,26 @@ All notable changes to `phil/email-preview` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.7-alpha - 2027-01-01
+
+### Security
+
+- Requires `phil/email-templates-bundle` 0.5.0-alpha, its latest security release; earlier versions are no longer
+  accepted.
+- A report no longer names the recipient of the email. The address of a tracking pixel, of a link missing from the
+  plain-text part or of `List-Unsubscribe` is quoted without its query, its mailbox and the segments of its path that do
+  not read as words, and `[recipient]` stands for each recipient token in what any rule quotes, the rules of an
+  application included. A report kept in a log held the address of the person, or the link that unsubscribes them.
+
+### Changed
+
+- `text-part` reports a link whose address is relative, such as `/account`: it leads nowhere from an email, and the
+  plain-text part left it out without a word.
+
+### Fixed
+
+- `tracking-pixel` finds a recipient token of which only some characters are encoded, such as `ana%2Bclub@a.test`.
+
 ## 0.1.6-alpha - 2026-12-29
 
 ### Changed
